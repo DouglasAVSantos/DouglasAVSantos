@@ -21,10 +21,6 @@ Bem-vindo ao meu perfil do GitHub!
 ![Junit](https://img.shields.io/badge/-Junit-25A162?style=flat-square&logo=java&logoColor=white)
 ![Mockito](https://img.shields.io/badge/-Mockito-4EA94B?style=flat-square&logo=java&logoColor=white)
 
-## 📊 Estatísticas do GitHub
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=DouglasAVSantos&show_icons=true&theme=radical)
-
 ## 📫 Contatos
 
 - [LinkedIn](https://linkedin.com/in/DouglasAVSantos)
