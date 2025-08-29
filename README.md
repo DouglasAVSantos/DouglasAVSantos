@@ -6,7 +6,7 @@ Bem-vindo ao meu perfil do GitHub!
 - 🌱 Focado em: **Java | Spring | Git | Docker | SQL & NoSQL | Swagger | Junit | Mockito**
 - 👯 Procurando colaborar em projetos de arquitetura de software e APIs
 - 💬 Pergunte-me sobre testes, microsserviços e boas práticas de código
-- 📫 Como me encontrar: [LinkedIn](https://linkedin.com/in/DouglasAVSantos) | douglas-avs@hotmail.com
+- 📫 Como me encontrar: [LinkedIn](https://linkedin.com/in/Douglas-avs) | douglas-avs@hotmail.com
 - ⚡ Curiosidade: Apaixonado por tecnologia e café ☕
 
 ## 🚀 Tecnologias
@@ -23,5 +23,5 @@ Bem-vindo ao meu perfil do GitHub!
 
 ## 📫 Contatos
 
-- [LinkedIn](https://linkedin.com/in/DouglasAVSantos)
+- [LinkedIn](https://linkedin.com/in/Douglas-avs)
 - douglas-avs@hotmail.com
