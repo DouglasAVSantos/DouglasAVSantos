@@ -4,7 +4,7 @@ Bem-vindo ao meu perfil do GitHub!
 
 - 🔭 Atualmente trabalhando com desenvolvimento **Back-end**
 - 🌱 Focado em: **Java | Spring | Git | Docker | SQL & NoSQL | Swagger | Junit | Mockito**
-- 👯 Procurando colaborar em projetos de arquitetura de software e APIs
+- 👯 Procurando colaborar em projetos como desenvolvedor java backend junior
 - 💬 Pergunte-me sobre testes, microsserviços e boas práticas de código
 - 📫 Como me encontrar: [LinkedIn](https://linkedin.com/in/Douglas-avs) | douglas-avs@hotmail.com
 - ⚡ Curiosidade: Apaixonado por tecnologia e café ☕
